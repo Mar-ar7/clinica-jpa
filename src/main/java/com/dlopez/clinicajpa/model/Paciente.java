@@ -59,7 +59,7 @@ public class Paciente {
     public List<Cita> getCitas() { return citas; }
     public void setCitas(List<Cita> citas) { this.citas = citas; }
 
-    // auxiliares
+
     public void addCita(Cita cita) {
         citas.add(cita);
         cita.setPaciente(this);
